@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pinturería — Reservas / Presupuesto</title>
+    <link rel="icon" type="image/png" href="./Logo.png">
+    <link href="styles.css" rel="stylesheet" />
+    <a href="https://wa.me/543516185138" class="whatsapp-float" target="_blank" aria-label="Chatear por WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+
+</head>
+
+<body>
+    <header class="site-header" role="banner">
+        <div class="site-header__inner container">
+            <div class="site-brand">
+                <a class="brand-link" href="index.html">
+                    <img src="./Logo.png" alt="República Colores" class="site-logo">
+                    <span>República Colores</span>
+                </a>
+            </div>
+
+            <nav class="site-nav" role="navigation" aria-label="Navegación principal">
+                <ul class="site-nav__list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="reservas.html" aria-current="page">Reservas</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-tools">
+                <button class="site-reserve" onclick="location.href='reservas.html'">Reservas</button>
+                <button aria-expanded="false" aria-label="Abrir menú" class="site-menu-toggle">☰</button>
+            </div>
+        </div>
+
+        <div class="site-menu" hidden id="site-menu">
+            <div class="container">
+                <ul class="site-menu__list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="reservas.html">Reservas</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="container reserva-page">
+        <h1>Reservas / Presupuesto</h1>
+        <p class="small muted">Completá nombre y DNI para reservar o generar un presupuesto.</p>
+
+        <div class="reserva-grid">
+            <section class="card">
+                <div style="display:flex;gap:10px;align-items:center;">
+                    <input id="addProductId" placeholder="ID del producto"
+                        style="flex:1;padding:10px;border-radius:8px;border:1px solid #eef6fb">
+                    <button id="btnAdd" class="btn btn-primary">Agregar</button>
+                </div>
+
+                <div class="cart-list" id="cartList" aria-live="polite" style="margin-top:12px">
+                    <div class="empty-msg">No hay productos en la reserva.</div>
+                </div>
+
+                <div style="margin-top:12px; display:flex; gap:8px; justify-content:space-between; align-items:center;">
+                    <div class="note-small"></div>
+                    <button id="clearCart" class="btn">Vaciar carrito</button>
+                </div>
+            </section>
+
+            <aside>
+                <div class="card">
+                    <h3>Datos para la reserva</h3>
+                    <div class="form-row">
+                        <label for="resName">Nombre completo</label>
+                        <input id="resName" placeholder="Ej: Juan Pérez">
+                    </div>
+                    <div class="form-row">
+                        <label for="resDni">DNI</label>
+                        <input id="resDni" placeholder="Ej: 20123456">
+                    </div>
+
+                    <div class="card" style="margin-top:10px">
+                        <h4>Resumen</h4>
+                        <div id="summaryRows" style="margin-top:8px"></div>
+                        <div class="total" id="totalAmount">$ 0</div>
+                        <div class="actions-row">
+                            <button id="btnReserve" class="btn btn-primary">Enviar por WhatsApp</button>
+                            <button id="btnDownload" class="btn btn-ghost">Descargar resumen</button>
+                        </div>
+                        <div id="resultMessage" style="margin-top:10px"></div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="site-footer__inner container">
+            <div class="footer-col about"><a href="index.html" class="brand-link"><strong>República Colores</strong></a>
+                <p class="small muted">Soluciones en pinturas y terminaciones.</p>
+            </div>
+            <div class="footer-col links">
+                <h4>Enlaces</h4>
+                <ul>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="promociones.html">Promociones</a></li>
+                    <li><a href="reservas.html">Reservas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact">
+                <h4>Contacto</h4>
+                <p class="small muted">San Jerónimo 3321 • Córdoba, AR</p>
+                <p class="small muted">Tel: +54 351 618 5138</p>
+            </div>
+        </div>
+        <div class="site-footer__bottom container">
+            <div class="small muted">© <span id="footerYear"></span> República Colores — Desarrollado por Dayenu Digital
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>

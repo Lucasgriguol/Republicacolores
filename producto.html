@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width,initial-scale=1" name="viewport" />
+  <title>Pinturería — Detalle de producto</title>
+  <link rel="icon" type="image/png" href="./Logo.png">
+  <link href="styles.css" rel="stylesheet" />
+  <a href="https://wa.me/543516185138" class="whatsapp-float" target="_blank" aria-label="Chatear por WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+  </a>
+</head>
+
+<body>
+  <header class="site-header" role="banner">
+    <div class="site-header__inner container">
+      <div class="site-brand">
+        <a class="brand-link" href="index.html">
+          <img src="./Logo.png" alt="República Colores" class="site-logo">
+          <span>República Colores</span>
+        </a>
+      </div>
+      <nav aria-label="Navegación principal" class="site-nav" role="navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </nav>
+      <div class="site-tools">
+        <button class="site-reserve" onclick="location.href='reservas.html'">Reservas</button>
+        <button aria-expanded="false" aria-label="Abrir menú" class="site-menu-toggle">☰</button>
+      </div>
+    </div>
+    <div class="site-menu" hidden id="site-menu">
+      <div class="container">
+        <ul class="site-menu__list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  
+  <main class="container product-page">
+    <div class="loading-center" id="productLoader">Cargando producto…</div>
+    <div class="product-grid" id="productGrid" style="display:none">
+      <div class="product-media">
+        <img alt="Producto" id="productImage" src="https://via.placeholder.com/800x600?text=Producto" />
+      </div>
+      <div class="product-info">
+        <h1 id="productTitle">Producto de ejemplo</h1>
+        <div class="product-price" id="productPrice">$ 1.200</div>
+        <div class="product-meta" id="productMeta"></div>
+        <div class="product-actions">
+          <button class="btn btn-ghost btn-wide" onclick="window.location.href='productos.html'">Volver al listado</button>
+          <button class="btn btn-primary" id="reserveBtn">Reservar</button>
+        </div>
+        <div class="product-desc" id="productDesc">
+          <h3>Descripción</h3>
+          <p class="small muted"></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner container">
+      <div class="footer-col about">
+        <a class="brand-link" href="index.html"><strong>República Colores</strong></a>
+        <p class="small muted">Soluciones en pinturas y terminaciones.</p>
+      </div>
+      <div class="footer-col links">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col contact">
+        <h4>Contacto</h4>
+        <p class="small muted">San Jerónimo 3321 • Córdoba, AR</p>
+        <p class="small muted">Tel: +54 351 618 5138</p>
+      </div>
+    </div>
+    <div class="site-footer__bottom container">
+      <div class="small muted">© <span id="footerYear"></span> República Colores — Desarrollado por Dayenu Digital</div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+
+</html>
